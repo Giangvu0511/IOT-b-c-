@@ -1,0 +1,2 @@
+kh có hình ảnh, nên cho cho code lên AI bảo generate cho cái lưu đồ thuật toán mà đọc luồng hoạt động, 
+nếu được thì bảo nó tạo cho cái ảnh cho dễ hiểu, cách đấu nối,cách hoạt động 
